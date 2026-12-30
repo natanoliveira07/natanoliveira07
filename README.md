@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**natanoliveira07/natanoliveira07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou Natan! 👋
 
-Here are some ideas to get you started:
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Focado em desenvolvimento Back-end com PHP.
+
+📍 Montes Claros - MG, Brasil
+
+## 🚀 Sobre mim
+
+- Estudando PHP e desenvolvimento web.
+- Aprimorando meus conhecimentos em bancos de dados.
+- Desenvolvendo projetos práticos para evoluir como programador.
+- Buscando minha primeira oportunidade na área de TI.
+
+## 🛠️ Tecnologias
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+## 📚 Cursos
+
+- PHP Moderno – Módulo 1 | Curso em Vídeo
+
+## 📂 Projetos
+
+**Task Manager** — Sistema de gerenciamento de tarefas desenvolvido com PHP e MySQL.
+
+## 📫 Contato
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:natanoliveira038@gmail.com)
