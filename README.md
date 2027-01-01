@@ -3,7 +3,7 @@
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
 
-💻 Focado em desenvolvimento Back-end com PHP.
+💻 Interessado em programação, desenvolvimento de sistemas e novas tecnologias.
 
 📍 Montes Claros - MG, Brasil
 
