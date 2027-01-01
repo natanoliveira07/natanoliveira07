@@ -27,7 +27,7 @@
 
 ## 📂 Projetos
 
-**Task Manager** — Sistema de gerenciamento de tarefas desenvolvido com PHP e MySQL.
+[**Task Manager**](https://github.com/natanoliveira07/task-manager) — Projeto pessoal desenvolvido para praticar PHP, MySQL, HTML e CSS.
 
 ## 📫 Contato
 
