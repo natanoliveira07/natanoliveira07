@@ -12,7 +12,7 @@
 - Estudando PHP e desenvolvimento web.
 - Aprimorando meus conhecimentos em bancos de dados.
 - Desenvolvendo projetos práticos para evoluir como programador.
-- Buscando minha primeira oportunidade na área de TI.
+- Interesse em aprender novas tecnologias e desenvolver projetos pessoais.
 
 ## 🛠️ Tecnologias que estou aprendendo.
 
